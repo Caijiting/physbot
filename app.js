@@ -217,7 +217,7 @@
     $('#results-panel').setAttribute('aria-labelledby',button.id);
     $('#plant-filter-label').hidden=study!=='manipulation';
     if(study==='manipulation')options($('#model-filter'),[['qwen8b','Qwen8B'],['qwen4b','Qwen4B']],'qwen8b');
-    else options($('#model-filter'),[['astra','Astra 6.2'],['sol','Sol 6.1']],'sol');
+    else options($('#model-filter'),[['astra','Astra 6.2'],['sol','Sol 6.1']],study==='humanoid'?'astra':'sol');
     renderResults();
   }));
   $('#model-filter').addEventListener('change',renderResults);
