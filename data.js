@@ -218,7 +218,7 @@ window.PHYSBOT_DATA = {
       },
       {
         "method": "Dynamics",
-        "success": 21,
+        "success": 24,
         "n": 24
       }
     ],

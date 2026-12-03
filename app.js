@@ -186,13 +186,13 @@
       table(['Condition','Complete successes','Success rate'],rows.map(row=>[row.method,`${row.success} / ${row.n}`,`${(row.success/row.n*100).toFixed(1)}%`]));
     } else if(study==='humanoid') {
       const rows=data.humanoid[model];
-      $('#chart-title').textContent=`${model==='astra'?'Astra':'Sol'} · challenging contacts`;
+      $('#chart-title').textContent=`${model==='astra'?'Astra 6.2':'Sol 6.1'} · challenging contacts`;
       $('#chart-subtitle').textContent='12 scenes, two generations · complete successes out of 24';
       rows.forEach(row=>$('#result-chart').append(bar(row)));
-      $('#result-insight').textContent='Dynamics reaches 21/24 for both agents. Rules and current-state calculations do not improve on Base; execution summaries provide model-dependent gains.';
+      $('#result-insight').textContent=`Dynamics reaches ${rows.find(row=>row.method==='Dynamics').success}/24, compared with ${rows.find(row=>row.method==='Base').success}/24 for Base. Execution summaries and analytical guidance provide model-dependent results.`;
       table(['Condition','Complete successes','Success rate'],rows.map(row=>[row.method,`${row.success} / ${row.n}`,`${(row.success/row.n*100).toFixed(1)}%`]));
     } else {
-      $('#chart-title').textContent=`${model==='astra'?'Astra':'Sol'} · household tasks`;
+      $('#chart-title').textContent=`${model==='astra'?'Astra 6.2':'Sol 6.1'} · household tasks`;
       $('#chart-subtitle').textContent='Five task families · complete successes out of 4 per task';
       const key=document.createElement('div');key.className='house-chart-key';key.innerHTML='<span>Base</span><span>Dynamics</span>';$('#result-chart').append(key);
       data.household.forEach(row=>{
@@ -217,7 +217,7 @@
     $('#results-panel').setAttribute('aria-labelledby',button.id);
     $('#plant-filter-label').hidden=study!=='manipulation';
     if(study==='manipulation')options($('#model-filter'),[['qwen8b','Qwen8B'],['qwen4b','Qwen4B']],'qwen8b');
-    else options($('#model-filter'),[['astra','Astra'],['sol','Sol']],'sol');
+    else options($('#model-filter'),[['astra','Astra 6.2'],['sol','Sol 6.1']],'sol');
     renderResults();
   }));
   $('#model-filter').addEventListener('change',renderResults);
