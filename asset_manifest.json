@@ -1,0 +1,115 @@
+{
+  "panda": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S01_V01_panda.mp4",
+    "sha256": "17dddcae75c642a45d30443d5a93845379d50c7553132cb64951be68b4ca2228",
+    "speed": 1.0,
+    "audio": false
+  },
+  "cartesian": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S04_V01_cartesian.mp4",
+    "sha256": "77b7566a72266cb86e540646bec73e4143e07c7d7451addb59410f48a0a3957b",
+    "speed": 1.0,
+    "audio": false
+  },
+  "push_pass": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S06_V04_push_pass.mp4",
+    "sha256": "3a3e27e370354014d451f1f04c9eae13dccb3e125b5205418cb4ce25334b59a9",
+    "speed": 1.0,
+    "audio": false
+  },
+  "grip_fail": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S02_V01_grip_fail.mp4",
+    "sha256": "a5b31401343c73596e7b0364d2f3bccaa982a811e95a1e92b6d5f7eda78ecc90",
+    "speed": 1.0,
+    "audio": false
+  },
+  "push_fail": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S02_V02_push_fail.mp4",
+    "sha256": "75e3032e3567f35665e1d69715e83e716ecc17d779b1162a2fcf33a59f9f4cb0",
+    "speed": 1.0,
+    "audio": false
+  },
+  "human_fail": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S07_V02_human_fail.mp4",
+    "sha256": "feaa5c17b1fa8913cbd384bda52ad8eb7a3896bc5f67dc11b5dff64832ffc478",
+    "speed": 3.0,
+    "audio": false
+  },
+  "human_pass": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S10_V02_human_pass.mp4",
+    "sha256": "4c55fab8524aa7fe3289535f9793428322879337d6adda26318388e8018d6f70",
+    "speed": 3.0,
+    "audio": false
+  },
+  "cabinet": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S01_V02_cabinet.mp4",
+    "sha256": "8eab55fa96850fb28ea063fe88e5d7ee50635ba6166beca98dc287e72b5ce73f",
+    "speed": 3.0,
+    "audio": false
+  },
+  "chair": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S11_V02_chair.mp4",
+    "sha256": "489d53c526eda54407f59be3456e601ade14c0b9feb889666bad27ad8b98b56b",
+    "speed": 3.0,
+    "audio": false
+  },
+  "box": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S11_V03_box.mp4",
+    "sha256": "20be2f53f79ca822d012509a77256067f742465e73c1be4a0e4bb6f7aadcf667",
+    "speed": 3.0,
+    "audio": false
+  },
+  "stairs": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S07_V03_stairs.mp4",
+    "sha256": "20e5a9d66df9e3708cf31acac1a5119ec0813e9dd80c6780dc359f9aaf4aba66",
+    "speed": 3.0,
+    "audio": false
+  },
+  "sit_walk": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S11_V05_sit_walk.mp4",
+    "sha256": "c98a497292735cf9fe21272d9846aa794a473df072adb45ba173208bf9f11bfa",
+    "speed": 3.0,
+    "audio": false
+  },
+  "piano": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S01_V03_piano.mp4",
+    "sha256": "88f92c39f6fbefecde5a1e51cde9bd45dc67d6c308f6470b9dc947171f1fc39b",
+    "speed": 1.0,
+    "audio": true
+  },
+  "piano_close": {
+    "source": "slides/physbot_20261127/google_slides_video_upload/videos_high_quality/S12_V02_piano_close.mp4",
+    "sha256": "e262ea2d011aebeed3110495643e54d58d91163667e640bcec6ae4a3eb7388ed",
+    "speed": 1.0,
+    "audio": false
+  },
+  "tray": {
+    "source": "results/arm_full_formal01/qwen4b__arm__physbot__shift-tray-5/rollout.mp4",
+    "sha256": "c5993e2c90ec4e431fe0e8f7bf677bc89ea70fe41364e358a8ae7ff860ab78e0",
+    "speed": 1,
+    "audio": false
+  },
+  "placement": {
+    "source": "results/arm_full_formal01/qwen8b__arm__base__id-balance-2/rollout.mp4",
+    "sha256": "2ff471cb17a9be327f807259bf21832852a72a6208b97a4bf7a1d650004c704b",
+    "speed": 1,
+    "audio": false
+  },
+  "hero": {
+    "sources": [
+      "panda",
+      "tray",
+      "push_pass",
+      "cabinet",
+      "chair",
+      "box",
+      "stairs",
+      "sit_walk",
+      "human_pass"
+    ],
+    "layout": "3x3",
+    "duration_s": 24,
+    "sha256": "69cb59956c077ee3744bfc6bd3e3772cffae77ae2bd50172beb49e7705d05109",
+    "audio": false
+  }
+}
