@@ -19,5 +19,3 @@ The piano section follows the title and supports original sound with synchronize
 The site is served by GitHub Pages from the root of `main`; `.nojekyll` disables Jekyll processing.
 No build step or external JavaScript dependencies are required.
 
-Page design inspired by [TartanMatch](https://tartanmatch.github.io/).
-Fonts and their OFL licenses are included in `assets/fonts/`.
